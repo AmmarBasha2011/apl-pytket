@@ -1,20 +1,20 @@
 {
-  "name": "pytket",
-  "package": "pytket",
-  "version": "1.0.0",
-  "title": "مكتبة pytket — مكتبة pytket للغة APL للغة APL",
-  "description": "مكتبة pytket للغة APL. كلمات عربية للغة APL تلف حزمة pytket.",
-  "entry": "pytket_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "pytket"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "pytket"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-pytket"
+ "name": "pytket",
+ "package": "pytket",
+ "version": "1.0.0",
+ "title": "مكتبة pytket للغة APL",
+ "description": "مكتبة pytket للغة APL. كلمات عربية للغة APL تلف حزمة pytket.",
+ "entry": "pytket_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "pytket"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "pytket"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-pytket"
 }
